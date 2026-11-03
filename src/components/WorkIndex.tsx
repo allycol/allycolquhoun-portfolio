@@ -10,7 +10,7 @@ type Item = Pick<Project, 'slug' | 'name' | 'tags' | 'year' | 'cover' | 'index'>
 const pad = (n: number) => String(n).padStart(2, '0');
 
 export default function WorkIndex({ items }: { items: Item[] }) {
-  const [view, setView] = useState<'list' | 'grid'>('list');
+  const [view, setView] = useState<'list' | 'grid'>('grid');
   const [hover, setHover] = useState<number | null>(null);
   const preview = useRef<HTMLDivElement>(null);
 
@@ -39,7 +39,7 @@ export default function WorkIndex({ items }: { items: Item[] }) {
           Selected work <sup>{items.length}</sup>
         </h2>
         <div className="toggle" role="group" aria-label="View">
-          <button aria-pressed={view === 'list'} onClick={() => setView('list')}>Index</button>
+          <button aria-pressed={view === 'list'} onClick={() => setView('list')}>List</button>
           <button aria-pressed={view === 'grid'} onClick={() => setView('grid')}>Grid</button>
         </div>
       </div>
