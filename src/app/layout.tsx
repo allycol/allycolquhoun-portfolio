@@ -4,24 +4,28 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import './globals.css';
 
+// display: 'block' — the fonts are preloaded, so hold text briefly rather than
+// flash a fallback that can't match the condensed width and reflows on swap.
 const display = Bricolage_Grotesque({
   subsets: ['latin'],
   axes: ['opsz', 'wdth'],
   variable: '--font-display',
+  display: 'block',
 });
 const serif = Instrument_Serif({
   subsets: ['latin'],
   weight: '400',
   style: ['normal', 'italic'],
   variable: '--font-serif',
+  display: 'block',
 });
-const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono' });
+const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono', display: 'block' });
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL ?? 'http://localhost:3000'),
   title: { default: 'Ally Colquhoun — Senior UI/UX & Brand Designer', template: '%s — Ally Colquhoun' },
   description:
-    'Ally Colquhoun is a Senior UI/UX & Brand Designer based in Kiama, NSW. Product, brand and digital work for Zettle, Livesign, Qantas, Vodafone and more.',
+    'Ally Colquhoun is a Senior UI/UX & Brand Designer based in Sydney. Product, brand and digital work for Zettle, Livesign, Qantas, Vodafone and more.',
   openGraph: { images: ['/work/zettle/00.webp'] },
 };
 

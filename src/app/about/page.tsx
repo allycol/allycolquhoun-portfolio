@@ -5,7 +5,7 @@ import { pad, toSections, type Block } from '@/lib/work';
 
 export const metadata: Metadata = {
   title: 'About',
-  description: 'British born, Kiama based. Designer, front end developer and creative lead.',
+  description: 'British born, Sydney based. Designer, front end developer and creative lead.',
 };
 
 const PATH = [

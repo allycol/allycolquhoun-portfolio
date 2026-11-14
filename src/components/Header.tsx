@@ -10,7 +10,7 @@ const NAV = [
   { href: '/contact', label: 'Say hi' },
 ];
 
-function KiamaTime() {
+function LocalTime() {
   const [t, setT] = useState('');
   useEffect(() => {
     const fmt = new Intl.DateTimeFormat('en-AU', {
@@ -21,7 +21,7 @@ function KiamaTime() {
     const id = setInterval(tick, 15_000);
     return () => clearInterval(id);
   }, []);
-  return <span className="clock">Kiama, NSW {t && <b>{t}</b>}</span>;
+  return <span className="clock">Sydney {t && <b>{t}</b>}</span>;
 }
 
 export default function Header() {
@@ -33,7 +33,7 @@ export default function Header() {
         <span className="mark-dot" />
         Ally Colquhoun
       </Link>
-      <KiamaTime />
+      <LocalTime />
       <nav aria-label="Main">
         {NAV.map((n) => (
           <Link key={n.href} href={n.href} className={active(n.href) ? 'is-active' : undefined}>
