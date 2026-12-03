@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Reveal from '@/components/Reveal';
+import ScrollStrip from '@/components/ScrollStrip';
 import { getProject, pad, projects, toSections, type Img } from '@/lib/work';
 
 export const dynamicParams = false;
@@ -63,7 +64,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             firstText = false;
             if (s.heading) n++;
             return (
-              <Reveal as="section" key={i} className={`case-section ${lede ? 'is-lede' : ''}`}>
+              <Reveal as="section" key={i} className={`case-section ${lede ? 'is-lede' : ''} ${s.aside ? 'has-aside' : ''}`}>
                 <div className="case-section-head">
                   {s.heading && (
                     <>
@@ -75,22 +76,39 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                 <div className="case-section-text">
                   {s.paras.map((t, j) => <p key={j}>{t}</p>)}
                 </div>
+                {s.aside && (
+                  <figure className={`case-aside ${s.aside.fill ? 'is-fill' : ''} ${s.aside.cutout ? 'is-cutout' : ''}`}>
+                    <Pic img={s.aside} alt={`${p.name} project image`} />
+                  </figure>
+                )}
               </Reveal>
             );
           }
           const b = s.block;
           if (b.type === 'image') {
             return (
-              <Reveal as="figure" key={i} className="case-media">
+              <Reveal as="figure" key={i} className={`case-media ${b.cutout ? 'is-cutout' : ''}`}>
                 <Pic img={b} alt={`${p.name} project image`} />
               </Reveal>
             );
           }
-          if (b.type === 'gallery') {
+          if (b.type === 'gallery' && b.strip) {
             return (
-              <div key={i} className={`case-gallery ${b.images.length % 2 ? 'is-odd' : ''}`}>
+              <ScrollStrip key={i} large={b.large} tall={b.tall} wide={b.images.every((img) => img.width / img.height > 1.5)} label={`${p.name} project images`}>
+                {b.images.map((img) => (
+                  <figure key={img.src} className={img.cutout ? 'is-cutout' : ''}>
+                    <Pic img={img} alt={`${p.name} project image`} />
+                  </figure>
+                ))}
+              </ScrollStrip>
+            );
+          }
+          if (b.type === 'gallery') {
+            const tall = b.images.every((img) => img.width / img.height < 3 / 5);
+            return (
+              <div key={i} className={`case-gallery ${b.columns === 3 ? `is-three ${tall ? 'is-tall' : ''}` : b.columns === 4 ? 'is-four' : b.columns === 2 ? `is-two ${b.images.every((img) => img.cutout || img.width / img.height < 1.1) ? 'is-pages' : b.images.every((img) => img.width / img.height > 1.3) ? 'is-boards' : ''}` : b.images.length % 2 ? 'is-odd' : ''}`}>
                 {b.images.map((img, j) => (
-                  <Reveal as="figure" key={img.src} delay={(j % 2) * 90}>
+                  <Reveal as="figure" key={img.src} className={img.cutout ? 'is-cutout' : ''} delay={(j % 2) * 90}>
                     <Pic img={img} alt={`${p.name} project image`} />
                   </Reveal>
                 ))}

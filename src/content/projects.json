@@ -21,7 +21,9 @@
         "type": "image",
         "src": "/work/zettle/01.webp",
         "width": 1651,
-        "height": 1178
+        "height": 1178,
+        "aside": true,
+        "fill": true
       },
       {
         "type": "heading",
@@ -40,12 +42,6 @@
         "text": "I spent much of my final year focused on the marketing and onboarding experience."
       },
       {
-        "type": "image",
-        "src": "/work/zettle/02.webp",
-        "width": 1800,
-        "height": 1144
-      },
-      {
         "type": "heading",
         "text": "Brand first"
       },
@@ -55,9 +51,11 @@
       },
       {
         "type": "image",
-        "src": "/work/zettle/03.webp",
+        "src": "/work/zettle/02.webp",
         "width": 1800,
-        "height": 774
+        "height": 1144,
+        "aside": true,
+        "fill": true
       },
       {
         "type": "heading",
@@ -68,6 +66,15 @@
         "text": "I created a playful illustration style, animated in Lottie, that became a key part of the interface. The idea was to make settlement feel like following a picture book: simple, step by step, and nothing to fear."
       },
       {
+        "type": "image",
+        "src": "/work/zettle/03.webp",
+        "width": 1800,
+        "height": 774,
+        "cutout": true,
+        "aside": true,
+        "fill": true
+      },
+      {
         "type": "heading",
         "text": "Acquisition website"
       },
@@ -76,10 +83,36 @@
         "text": "The marketing pages were where I tested type pairings, colour, illustration and photography together. They carry the most personality, which let the product UI stay cleaner and more focused."
       },
       {
-        "type": "image",
-        "src": "/work/zettle/04.webp",
-        "width": 1800,
-        "height": 4833
+        "type": "gallery",
+        "images": [
+          {
+            "src": "/work/zettle/04-1.webp",
+            "width": 1352,
+            "height": 1090
+          },
+          {
+            "src": "/work/zettle/04-2.webp",
+            "width": 1352,
+            "height": 1162
+          },
+          {
+            "src": "/work/zettle/04-3.webp",
+            "width": 1352,
+            "height": 896
+          },
+          {
+            "src": "/work/zettle/04-4.webp",
+            "width": 1352,
+            "height": 1214
+          },
+          {
+            "src": "/work/zettle/04-m1.webp",
+            "width": 329,
+            "height": 672
+          }
+        ],
+        "strip": true,
+        "tall": true
       },
       {
         "type": "heading",
@@ -125,18 +158,20 @@
         "text": "I designed the brand, the store and every asset around it, and looked after the digital side of the business day to day. That meant working across design, front end development, marketing and photography."
       },
       {
-        "type": "image",
-        "src": "/work/comoditi/02.webp",
-        "width": 1800,
-        "height": 2312
-      },
-      {
         "type": "heading",
         "text": "Building the brand"
       },
       {
         "type": "text",
         "text": "The identity evolved over several rounds as the label found its voice. The latest version is minimal and confident, letting the product and photography lead."
+      },
+      {
+        "type": "image",
+        "src": "/work/comoditi/02.webp",
+        "width": 1800,
+        "height": 2312,
+        "aside": true,
+        "fill": true
       },
       {
         "type": "gallery",
@@ -156,7 +191,8 @@
             "width": 1131,
             "height": 3037
           }
-        ]
+        ],
+        "columns": 3
       },
       {
         "type": "heading",
@@ -178,13 +214,33 @@
       },
       {
         "type": "text",
-        "text": "The most common pre purchase questions were about fit. I designed a sizing tool that answered them on the product page, and it became one of the biggest drivers of conversion. [Add the uplift if you have it.]"
+        "text": "The most common pre purchase questions were about fit. I designed a sizing tool that answered them on the product page, and it became one of the biggest drivers of conversion."
       },
       {
-        "type": "image",
-        "src": "/work/comoditi/07.webp",
-        "width": 1800,
-        "height": 1367
+        "type": "gallery",
+        "images": [
+          {
+            "src": "/work/comoditi/07-1.webp",
+            "width": 882,
+            "height": 723
+          },
+          {
+            "src": "/work/comoditi/07-2.webp",
+            "width": 882,
+            "height": 723
+          },
+          {
+            "src": "/work/comoditi/07-3.webp",
+            "width": 882,
+            "height": 723
+          },
+          {
+            "src": "/work/comoditi/07-4.webp",
+            "width": 882,
+            "height": 723
+          }
+        ],
+        "columns": 4
       },
       {
         "type": "heading",
@@ -232,7 +288,8 @@
             "width": 1080,
             "height": 1080
           }
-        ]
+        ],
+        "strip": true
       },
       {
         "type": "heading",
@@ -280,7 +337,8 @@
             "width": 1080,
             "height": 1080
           }
-        ]
+        ],
+        "strip": true
       }
     ],
     "year": "2018"
@@ -305,9 +363,12 @@
       },
       {
         "type": "image",
-        "src": "/work/livesign/01.webp",
-        "width": 1719,
-        "height": 1983
+        "src": "/work/livesign/01-cutout.webp",
+        "width": 1247,
+        "height": 1488,
+        "aside": true,
+        "cutout": true,
+        "fill": true
       },
       {
         "type": "heading",
@@ -322,18 +383,28 @@
         "text": "I sat between the head of product, several marketing managers and a development team of three to four. Balancing product priorities with marketing goals was a constant part of the role, and I regularly worked through technical constraints with the developers, contributing to the front end build where it made sense. I also briefed and oversaw the work of a junior designer."
       },
       {
-        "type": "image",
-        "src": "/work/livesign/02.webp",
-        "width": 1800,
-        "height": 1144
-      },
-      {
         "type": "heading",
         "text": "A brand built for trust"
       },
       {
         "type": "text",
         "text": "I created the identity from scratch: logo, colour palette and type system. It had to do two jobs at once. To a bank it needed to look secure, capable and professional. To a first time signer it needed to feel calm and easy. Locking the visual language down early meant that once flows were agreed, we could move straight into high fidelity design and keep build moving quickly."
+      },
+      {
+        "type": "image",
+        "src": "/work/livesign/02.webp",
+        "width": 1800,
+        "height": 1144,
+        "aside": true,
+        "fill": true
+      },
+      {
+        "type": "heading",
+        "text": "Marketing website"
+      },
+      {
+        "type": "text",
+        "text": "The marketing site gave the brand room to stretch, with bolder type, illustration and photography. That freed the product itself to stay quieter and more formal, which suits a tool people use to sign legal documents."
       },
       {
         "type": "gallery",
@@ -353,15 +424,16 @@
             "width": 1800,
             "height": 2185
           }
-        ]
+        ],
+        "columns": 3
       },
       {
         "type": "heading",
-        "text": "Marketing website"
+        "text": "Designing the signing journey"
       },
       {
         "type": "text",
-        "text": "The marketing site gave the brand room to stretch, with bolder type, illustration and photography. That freed the product itself to stay quieter and more formal, which suits a tool people use to sign legal documents."
+        "text": "The core of the product is a guided flow that takes a signer from invitation to identity check to a signed contract. My focus was reducing anxiety at every step: one task per screen, plain language instead of legal language, and clear feedback on what happens next."
       },
       {
         "type": "gallery",
@@ -396,19 +468,8 @@
             "width": 1242,
             "height": 2208
           }
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "Designing the signing journey"
-      },
-      {
-        "type": "text",
-        "text": "The core of the product is a guided flow that takes a signer from invitation to identity check to a signed contract. My focus was reducing anxiety at every step: one task per screen, plain language instead of legal language, and clear feedback on what happens next."
-      },
-      {
-        "type": "embed",
-        "src": "https://www-ccv.adobe.io/v1/player/ccv/ScFjueVn5i3/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View"
+        ],
+        "strip": true
       },
       {
         "type": "heading",
@@ -417,6 +478,10 @@
       {
         "type": "text",
         "text": "Video became one of our most useful tools for explaining Livesign to clients and signers. I storyboarded and scripted the explainer from scratch, sourced the footage, then edited it and built the animations myself."
+      },
+      {
+        "type": "embed",
+        "src": "https://www-ccv.adobe.io/v1/player/ccv/ScFjueVn5i3/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View"
       },
       {
         "type": "heading",
@@ -479,7 +544,8 @@
             "width": 1080,
             "height": 1080
           }
-        ]
+        ],
+        "strip": true
       }
     ],
     "year": "2023"
@@ -508,15 +574,39 @@
       },
       {
         "type": "image",
-        "src": "/work/kester-james/01.webp",
-        "width": 1800,
-        "height": 1400
+        "src": "/work/kester-james/01-cutout.webp",
+        "width": 1601,
+        "height": 1329,
+        "cutout": true,
+        "aside": true,
+        "fill": true
       },
       {
-        "type": "image",
-        "src": "/work/kester-james/02.webp",
-        "width": 1800,
-        "height": 3570
+        "type": "gallery",
+        "images": [
+          {
+            "src": "/work/kester-james/02-1.webp",
+            "width": 1224,
+            "height": 1100
+          },
+          {
+            "src": "/work/kester-james/02-2.webp",
+            "width": 1224,
+            "height": 1298
+          },
+          {
+            "src": "/work/kester-james/02-m1.webp",
+            "width": 367,
+            "height": 696
+          },
+          {
+            "src": "/work/kester-james/02-m2.webp",
+            "width": 367,
+            "height": 636
+          }
+        ],
+        "strip": true,
+        "tall": true
       }
     ],
     "year": "2023"
@@ -543,7 +633,9 @@
         "type": "image",
         "src": "/work/mercho-pod/01.webp",
         "width": 1674,
-        "height": 1451
+        "height": 1451,
+        "aside": true,
+        "fill": true
       },
       {
         "type": "heading",
@@ -566,7 +658,8 @@
             "width": 1440,
             "height": 3271
           }
-        ]
+        ],
+        "columns": 2
       }
     ],
     "year": "2023"
@@ -590,6 +683,14 @@
         "text": "Galilee manages mortgage and loan documentation for some of Australia's largest financial institutions. The firm had a solid logo and colour palette, but no wider system for print or digital work. As it prepared to launch into conveyancing, it also needed to advertise online for the first time."
       },
       {
+        "type": "heading",
+        "text": "Tender documents"
+      },
+      {
+        "type": "text",
+        "text": "Tender documents are how Galilee wins and retains business with national financial institutions, so they have to look as considered as the service behind them. I designed the tender system and managed it through to print, drawing on my background in print production."
+      },
+      {
         "type": "gallery",
         "images": [
           {
@@ -607,21 +708,8 @@
             "width": 1364,
             "height": 1930
           }
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "Tender documents"
-      },
-      {
-        "type": "text",
-        "text": "Tender documents are how Galilee wins and retains business with national financial institutions, so they have to look as considered as the service behind them. I designed the tender system and managed it through to print, drawing on my background in print production."
-      },
-      {
-        "type": "image",
-        "src": "/work/galilee/04.webp",
-        "width": 1800,
-        "height": 804
+        ],
+        "columns": 3
       },
       {
         "type": "heading",
@@ -630,6 +718,12 @@
       {
         "type": "text",
         "text": "This was Galilee's first venture into online advertising. I led the campaign from ideation to rollout, planning and designing a suite of animated banners for Google and Bing to support the conveyancing launch."
+      },
+      {
+        "type": "image",
+        "src": "/work/galilee/04.webp",
+        "width": 1800,
+        "height": 804
       }
     ],
     "year": "2023"
@@ -654,9 +748,12 @@
       },
       {
         "type": "image",
-        "src": "/work/selz/01.webp",
-        "width": 1800,
-        "height": 1400
+        "src": "/work/selz/01-cutout.webp",
+        "width": 1601,
+        "height": 1329,
+        "aside": true,
+        "fill": true,
+        "cutout": true
       },
       {
         "type": "heading",
@@ -679,11 +776,13 @@
             "height": 4021
           },
           {
-            "src": "/work/selz/03.webp",
-            "width": 1800,
-            "height": 1400
+            "src": "/work/selz/03-cutout.webp",
+            "width": 1023,
+            "height": 1274,
+            "cutout": true
           }
-        ]
+        ],
+        "columns": 2
       },
       {
         "type": "heading",
@@ -726,7 +825,8 @@
             "width": 1200,
             "height": 630
           }
-        ]
+        ],
+        "strip": true
       },
       {
         "type": "heading",
@@ -749,7 +849,8 @@
             "width": 1620,
             "height": 1197
           }
-        ]
+        ],
+        "columns": 2
       }
     ],
     "year": "2018"
@@ -774,9 +875,12 @@
       },
       {
         "type": "image",
-        "src": "/work/qantas/01.webp",
-        "width": 1800,
-        "height": 1400
+        "src": "/work/qantas/01-cutout.webp",
+        "width": 1601,
+        "height": 1329,
+        "aside": true,
+        "fill": true,
+        "cutout": true
       },
       {
         "type": "heading",
@@ -785,6 +889,14 @@
       {
         "type": "text",
         "text": "I was a UI Designer in an agile, lean UX team. Day to day that meant sketch sessions, workshop facilitation, rapid prototyping, user testing and presenting to stakeholders."
+      },
+      {
+        "type": "heading",
+        "text": "Choosing where to focus"
+      },
+      {
+        "type": "text",
+        "text": "Rather than redesign everything at once, we focused on the journeys and UI elements that would make the biggest difference to business objectives. The one I spent most time on was the site masthead and navigation system, the part of the site every customer touches."
       },
       {
         "type": "gallery",
@@ -804,21 +916,9 @@
             "width": 1440,
             "height": 750
           }
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "Choosing where to focus"
-      },
-      {
-        "type": "text",
-        "text": "Rather than redesign everything at once, we focused on the journeys and UI elements that would make the biggest difference to business objectives. The one I spent most time on was the site masthead and navigation system, the part of the site every customer touches."
-      },
-      {
-        "type": "image",
-        "src": "/work/qantas/05.webp",
-        "width": 1800,
-        "height": 1033
+        ],
+        "strip": true,
+        "large": true
       },
       {
         "type": "heading",
@@ -830,9 +930,12 @@
       },
       {
         "type": "image",
-        "src": "/work/qantas/06.webp",
-        "width": 1800,
-        "height": 2653
+        "src": "/work/qantas/05-cutout.webp",
+        "width": 1438,
+        "height": 760,
+        "aside": true,
+        "fill": true,
+        "cutout": true
       },
       {
         "type": "heading",
@@ -841,6 +944,14 @@
       {
         "type": "text",
         "text": "We had an ideal testing setup. Most Friday afternoons we spoke with Qantas travellers waiting for their flights: real customers, with a few spare minutes and plenty of opinions. Their feedback shaped each round of prototypes."
+      },
+      {
+        "type": "image",
+        "src": "/work/qantas/06.webp",
+        "width": 1800,
+        "height": 2653,
+        "aside": true,
+        "fill": true
       }
     ],
     "year": "2018"
@@ -865,9 +976,12 @@
       },
       {
         "type": "image",
-        "src": "/work/frollo/01.webp",
-        "width": 1800,
-        "height": 1329
+        "src": "/work/frollo/01-cutout.webp",
+        "width": 1123,
+        "height": 967,
+        "cutout": true,
+        "aside": true,
+        "fill": true
       },
       {
         "type": "text",
@@ -901,7 +1015,8 @@
             "width": 750,
             "height": 1334
           }
-        ]
+        ],
+        "strip": true
       },
       {
         "type": "text",
@@ -909,9 +1024,12 @@
       },
       {
         "type": "image",
-        "src": "/work/frollo/07.webp",
-        "width": 1800,
-        "height": 1329
+        "src": "/work/frollo/07-cutout.webp",
+        "width": 813,
+        "height": 1114,
+        "cutout": true,
+        "aside": true,
+        "fill": true
       }
     ],
     "year": "2018"
@@ -938,7 +1056,9 @@
         "type": "image",
         "src": "/work/fame-partners/01.webp",
         "width": 1336,
-        "height": 2066
+        "height": 2066,
+        "aside": true,
+        "fill": true
       },
       {
         "type": "heading",
@@ -965,7 +1085,8 @@
             "width": 1280,
             "height": 2642
           }
-        ]
+        ],
+        "columns": 2
       }
     ],
     "year": "2018"
@@ -992,7 +1113,9 @@
         "type": "image",
         "src": "/work/vodafone/01.webp",
         "width": 1800,
-        "height": 1125
+        "height": 1125,
+        "aside": true,
+        "fill": true
       },
       {
         "type": "heading",
@@ -1003,18 +1126,20 @@
         "text": "I joined in the BAU team, mostly designing banners, and quickly moved into the My Vodafone business unit, which looked after existing customers. I worked in small agile teams and alongside departments outside digital, including retail and customer service."
       },
       {
-        "type": "image",
-        "src": "/work/vodafone/02.webp",
-        "width": 1800,
-        "height": 887
-      },
-      {
         "type": "heading",
         "text": "The app home screen"
       },
       {
         "type": "text",
         "text": "The home screen was our main focus. Usage dials tested very well with customers, so I spent a lot of time refining these complex graphics until they were clear at a glance."
+      },
+      {
+        "type": "image",
+        "src": "/work/vodafone/02.webp",
+        "width": 1800,
+        "height": 887,
+        "aside": true,
+        "fill": true
       },
       {
         "type": "heading",
@@ -1051,7 +1176,8 @@
             "width": 1600,
             "height": 2358
           }
-        ]
+        ],
+        "columns": 2
       }
     ],
     "year": "2018"
@@ -1075,21 +1201,22 @@
             "height": 540
           },
           {
-            "src": "/work/carryology/02.webp",
-            "width": 1200,
-            "height": 900
+            "src": "/work/carryology/02-cutout.webp",
+            "width": 902,
+            "height": 744,
+            "cutout": true
           }
-        ]
-      },
-      {
-        "type": "image",
-        "src": "/work/carryology/03.webp",
-        "width": 1280,
-        "height": 3603
+        ],
+        "columns": 2
       },
       {
         "type": "gallery",
         "images": [
+          {
+            "src": "/work/carryology/03.webp",
+            "width": 1280,
+            "height": 3603
+          },
           {
             "src": "/work/carryology/04.webp",
             "width": 1280,
@@ -1100,7 +1227,8 @@
             "width": 1280,
             "height": 2430
           }
-        ]
+        ],
+        "columns": 3
       }
     ],
     "year": "2018"
@@ -1116,16 +1244,21 @@
     },
     "blocks": [
       {
-        "type": "image",
-        "src": "/work/kmart/01.webp",
-        "width": 1500,
-        "height": 1167
-      },
-      {
-        "type": "image",
-        "src": "/work/kmart/02.webp",
-        "width": 1600,
-        "height": 1820
+        "type": "gallery",
+        "images": [
+          {
+            "src": "/work/kmart/01-cutout.webp",
+            "width": 1334,
+            "height": 1107,
+            "cutout": true
+          },
+          {
+            "src": "/work/kmart/02.webp",
+            "width": 1600,
+            "height": 1820
+          }
+        ],
+        "columns": 2
       },
       {
         "type": "gallery",
@@ -1140,7 +1273,8 @@
             "width": 1280,
             "height": 2262
           }
-        ]
+        ],
+        "columns": 2
       }
     ],
     "year": "2018"
@@ -1167,34 +1301,43 @@
             "src": "/work/outdoorkit/02.webp",
             "width": 1200,
             "height": 848
-          },
-          {
-            "src": "/work/outdoorkit/03.webp",
-            "width": 1440,
-            "height": 2450
           }
-        ]
-      },
-      {
-        "type": "image",
-        "src": "/work/outdoorkit/04.webp",
-        "width": 1800,
-        "height": 1400
+        ],
+        "columns": 2
       },
       {
         "type": "gallery",
         "images": [
           {
-            "src": "/work/outdoorkit/05.webp",
-            "width": 1200,
-            "height": 900
+            "src": "/work/outdoorkit/04-cutout.webp",
+            "width": 1601,
+            "height": 1329,
+            "cutout": true
+          },
+          {
+            "src": "/work/outdoorkit/05-cutout.webp",
+            "width": 902,
+            "height": 743,
+            "cutout": true
+          }
+        ],
+        "columns": 2
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "src": "/work/outdoorkit/03.webp",
+            "width": 1440,
+            "height": 2450
           },
           {
             "src": "/work/outdoorkit/06.webp",
             "width": 1440,
             "height": 2550
           }
-        ]
+        ],
+        "columns": 2
       }
     ],
     "year": "2018"
@@ -1210,10 +1353,26 @@
     },
     "blocks": [
       {
-        "type": "image",
-        "src": "/work/perfect-lights/01.webp",
-        "width": 1200,
-        "height": 900
+        "type": "gallery",
+        "images": [
+          {
+            "src": "/work/perfect-lights/01-cutout.webp",
+            "width": 903,
+            "height": 744,
+            "cutout": true
+          },
+          {
+            "src": "/work/perfect-lights/04.webp",
+            "width": 1200,
+            "height": 844
+          },
+          {
+            "src": "/work/perfect-lights/05.webp",
+            "width": 1200,
+            "height": 844
+          }
+        ],
+        "strip": true
       },
       {
         "type": "gallery",
@@ -1228,22 +1387,8 @@
             "width": 1440,
             "height": 2703
           }
-        ]
-      },
-      {
-        "type": "gallery",
-        "images": [
-          {
-            "src": "/work/perfect-lights/04.webp",
-            "width": 1200,
-            "height": 844
-          },
-          {
-            "src": "/work/perfect-lights/05.webp",
-            "width": 1200,
-            "height": 844
-          }
-        ]
+        ],
+        "columns": 2
       }
     ],
     "year": "2018"
@@ -1259,16 +1404,20 @@
     },
     "blocks": [
       {
-        "type": "image",
-        "src": "/work/maxcap/01.webp",
-        "width": 1800,
-        "height": 2063
-      },
-      {
-        "type": "image",
-        "src": "/work/maxcap/02.webp",
-        "width": 1800,
-        "height": 1703
+        "type": "gallery",
+        "images": [
+          {
+            "src": "/work/maxcap/01.webp",
+            "width": 1800,
+            "height": 2063
+          },
+          {
+            "src": "/work/maxcap/02.webp",
+            "width": 1800,
+            "height": 1703
+          }
+        ],
+        "columns": 2
       }
     ],
     "year": "2018"
@@ -1285,21 +1434,26 @@
     "blocks": [
       {
         "type": "image",
-        "src": "/work/mont/01.webp",
-        "width": 1200,
-        "height": 810
+        "src": "/work/mont/01-cutout.webp",
+        "width": 1034,
+        "height": 503,
+        "cutout": true
       },
       {
-        "type": "image",
-        "src": "/work/mont/02.webp",
-        "width": 1200,
-        "height": 2354
-      },
-      {
-        "type": "image",
-        "src": "/work/mont/03.webp",
-        "width": 1200,
-        "height": 2413
+        "type": "gallery",
+        "images": [
+          {
+            "src": "/work/mont/02.webp",
+            "width": 1200,
+            "height": 2354
+          },
+          {
+            "src": "/work/mont/03.webp",
+            "width": 1200,
+            "height": 2413
+          }
+        ],
+        "columns": 2
       }
     ],
     "year": "2018"
@@ -1315,14 +1469,13 @@
     },
     "blocks": [
       {
-        "type": "image",
-        "src": "/work/pinos-dolce-vita/01.webp",
-        "width": 1200,
-        "height": 1260
-      },
-      {
         "type": "gallery",
         "images": [
+          {
+            "src": "/work/pinos-dolce-vita/01.webp",
+            "width": 1200,
+            "height": 1260
+          },
           {
             "src": "/work/pinos-dolce-vita/02.webp",
             "width": 1200,
@@ -1333,7 +1486,9 @@
             "width": 1200,
             "height": 2209
           }
-        ]
+        ],
+        "strip": true,
+        "tall": true
       }
     ],
     "year": "2018"

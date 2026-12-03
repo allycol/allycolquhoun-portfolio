@@ -1,12 +1,15 @@
 import raw from '@/content/projects.json';
 import { META } from '@/content/meta';
 
-export type Img = { src: string; width: number; height: number };
+export type Img = { src: string; width: number; height: number; cutout?: boolean };
 export type Block =
   | { type: 'heading'; text: string }
   | { type: 'text'; text: string }
-  | ({ type: 'image' } & Img)
-  | { type: 'gallery'; images: Img[] }
+  /** `aside` sits the image to the right of the section text it follows;
+      `fill` lets it grow to half the page width; `cutout` drops the panel behind a transparent image. */
+  | ({ type: 'image'; aside?: boolean; fill?: boolean; cutout?: boolean } & Img)
+  /** `strip` is a single row that scrolls sideways (see ScrollStrip). */
+  | { type: 'gallery'; images: Img[]; columns?: 2 | 3 | 4; strip?: boolean; large?: boolean; tall?: boolean }
   | { type: 'embed'; src: string };
 
 export type Project = {
@@ -36,7 +39,7 @@ export const pad = (n: number) => String(n).padStart(2, '0');
 
 /** Groups a project's flat block list into text sections and media rows. */
 export type Section =
-  | { kind: 'text'; heading?: string; paras: string[] }
+  | { kind: 'text'; heading?: string; paras: string[]; aside?: Img & { fill?: boolean; cutout?: boolean } }
   | { kind: 'media'; block: Extract<Block, { type: 'image' | 'gallery' | 'embed' }> };
 
 export function toSections(blocks: Block[]): Section[] {
@@ -52,6 +55,8 @@ export function toSections(blocks: Block[]): Section[] {
         out.push(cur);
       }
       cur.paras.push(b.text);
+    } else if (b.type === 'image' && b.aside && cur) {
+      cur.aside = b;
     } else {
       out.push({ kind: 'media', block: b });
       cur = null;
